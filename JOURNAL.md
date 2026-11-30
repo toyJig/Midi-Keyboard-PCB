@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 3 | Tier 1 | 11h | 3 |
+| Week 3 | Tier 1 | 12h | 3 |
 
 ## Contents
 
@@ -58,12 +58,15 @@ Added another silkscreen decoration on the back:
 
 ### 2026-11-29: I went ahead and added starter code for the esp32 waveshare used on the midi keyboard as requested for the revision.
 
-**2h**
+**3h**
 
 I went ahead and added starter code for the esp32 waveshare used on the midi keyboard as requested for the revision.
 ![image](https://halflife.hackclub-assets.com/sessions/A1g9crjQinL4h8m4FayIpcASMHZiPgLG/a2749090d7c6e3d440a582e2cd182c857754e83484f24f436ff445e80bf7d5d6.png)
 
 Aside from that, I also went through the read me and made it fit the requirements better (alt text).
 ![image](https://halflife.hackclub-assets.com/sessions/A1g9crjQinL4h8m4FayIpcASMHZiPgLG/2a9ed9231db4cb4cb74f24b8fbcbaea8a506d678f126e6ec6434a38b0d7a872f.png)
+
+Also added better BOM in case this project gets returned yet again for the BOM like CAD week, sorta synced to the hacklife bom in projects tab:
+![image](https://halflife.hackclub-assets.com/sessions/A1g9crjQinL4h8m4FayIpcASMHZiPgLG/a2a854eeb784d4f140ea173386093991b3b09e11f4beded9b8db3edc1d52b703.png)
 
 I'll touch more on the dependency issues later in in build week potentially.
