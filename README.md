@@ -1,6 +1,12 @@
 # Midi-Keyboard-PCB
 A simple small MIDI Keyboard PCB designed for Half Life Hack Club with buttons, sliders, potentiometer and mcu.
 
+## Firmware starter
+
+Starter firmware is in [firmware/MidiTouchpad/MidiTouchpad.ino](./firmware/MidiTouchpad/MidiTouchpad.ino). It scans the seven touch inputs, three switches, two sliders, rotary encoder, and NeoPixel, and sends USB MIDI notes and control changes.
+
+The schematic connects seven touch electrodes (`TOUCH1`–`TOUCH7`, GPIO7–GPIO13), and the sketch uses all seven. The default notes are C4 through F#4 (four white keys and three black keys); edit `KEY_NOTES` near the top of the sketch to change the pitches.
+
 View the PCB Here!:
 
 [![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2FtoyJig%2FMidi-Keyboard-PCB)
